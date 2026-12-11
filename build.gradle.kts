@@ -6,7 +6,7 @@ plugins {
     id("java")
     id("jacoco")
     id("com.diffplug.spotless") version "8.12.0"
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
     id("org.jetbrains.intellij.platform") version "2.20.1"
     id("org.jetbrains.grammarkit") version "2023.3.0.4"
 }
